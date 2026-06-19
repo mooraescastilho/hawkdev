@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HawkDev</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter', sans-serif;
+}
+
+body{
+background: radial-gradient(circle at top, #111 0%, #050505 100%);
+color:white;
+}
+
+/* HEADER */
+header{
+height:80px;
+background:rgba(0,0,0,0.85);
+backdrop-filter: blur(10px);
+border-bottom:1px solid #d4af37;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 60px;
+position:fixed;
+top:0;
+width:100%;
+z-index:10;
+}
+
+.brand{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:26px;
+font-weight:800;
+}
+
+.brand img{
+width:45px;
+height:45px;
+object-fit:contain;
+}
+
+.brand span{
+color:#d4af37;
+}
+
+nav a{
+color:#ddd;
+text-decoration:none;
+margin-left:25px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+/* HERO */
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:120px 80px 60px;
+gap:60px;
+max-width:1200px;
+margin:auto;
+}
+
+.left{
+flex:1;
+}
+
+.left h1{
+font-size:60px;
+line-height:1.1;
+}
+
+.left h1 span{
+color:#d4af37;
+}
+
+.left p{
+margin-top:20px;
+font-size:18px;
+color:#bbb;
+line-height:1.6;
+}
+
+/* FORM */
+.form{
+background:rgba(255,255,255,0.06);
+backdrop-filter: blur(12px);
+width:420px;
+padding:35px;
+border-radius:25px;
+border:1px solid rgba(212,175,55,0.4);
+box-shadow:0 20px 60px rgba(0,0,0,0.5);
+}
+
+.form h2{
+font-size:28px;
+margin-bottom:25px;
+}
+
+.input{
+margin-bottom:18px;
+}
+
+.input label{
+display:block;
+font-weight:600;
+margin-bottom:6px;
+}
+
+.input input{
+width:100%;
+padding:14px;
+border-radius:12px;
+border:none;
+outline:none;
+font-size:15px;
+}
+
+/* BOTÃO */
+button{
+width:100%;
+padding:15px;
+border:none;
+background:linear-gradient(90deg,#d4af37,#f5d76e);
+border-radius:12px;
+font-weight:700;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.03);
+}
+
+/* SERVICES */
+.services{
+padding:80px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#111;
+border:1px solid rgba(212,175,55,0.4);
+border-radius:20px;
+padding:30px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:#d4af37;
+}
+
+.card h3{
+color:#d4af37;
+margin-bottom:10px;
+}
+
+.card p{
+color:#bbb;
+line-height:1.5;
+}
+
+/* DETAILS */
+.details{
+max-width:1200px;
+margin:auto;
+padding:60px 20px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.detail{
+background:#111;
+padding:25px;
+border-radius:15px;
+border:1px solid #222;
+}
+
+.detail h3{
+color:#d4af37;
+margin-bottom:8px;
+}
+
+/* RESPONSIVO */
+@media(max-width:900px){
+
+header{
+padding:0 20px;
+}
+
+nav{
+display:none;
+}
+
+.hero{
+flex-direction:column;
+text-align:center;
+padding:120px 20px;
+}
+
+.left h1{
+font-size:40px;
+}
+
+.form{
+width:100%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="brand">
+<img src="hawk.jpeg">
+Hawk<span>Dev</span>
+</div>
+
+<nav>
+<a href="#">Início</a>
+<a href="#informacao">Serviços</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="left">
+<h1>Sites profissionais que fazem sua empresa <span>crescer</span></h1>
+<p>Desenvolvemos sites modernos, rápidos e responsivos para destacar sua marca no digital e aumentar seus clientes.</p>
+</div>
+
+<div class="form" id="contato">
+
+<h2>Fale comigo</h2>
+
+<div class="input">
+<label>Nome</label>
+<input id="nome" placeholder="Seu nome">
+</div>
+
+<div class="input">
+<label>Telefone</label>
+<input id="telefone" placeholder="Seu WhatsApp">
+</div>
+
+<button onclick="whatsapp()">Entrar em contato</button>
+
+</div>
+
+</section>
+
+<section class="services" id="informacao">
+
+<h2 class="title">Nossos serviços</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Site Profissional</h3>
+<p>Ideal para empresas que querem mais credibilidade e presença online.</p>
+</div>
+
+<div class="card">
+<h3>Site Comercial</h3>
+<p>Perfeito para divulgar serviços e atrair novos clientes.</p>
+</div>
+
+<div class="card">
+<h3>E-commerce</h3>
+<p>Loja virtual completa para vender produtos online.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="details">
+
+<div class="detail">
+<h3>Design Premium</h3>
+<p>Visual moderno que transmite confiança.</p>
+</div>
+
+<div class="detail">
+<h3>Responsivo</h3>
+<p>Funciona perfeitamente em celular, tablet e PC.</p>
+</div>
+
+<div class="detail">
+<h3>Suporte</h3>
+<p>Acompanhamento após entrega do projeto.</p>
+</div>
+
+</section>
+
+<script>
+
+function whatsapp(){
+
+let nome = document.getElementById("nome").value.trim();
+let telefone = document.getElementById("telefone").value.trim();
+
+if(nome === "" || telefone === ""){
+alert("Por favor, preencha seu nome e telefone.");
+return;
+}
+
+let mensagem = `Olá, tudo bem? Quero saber mais sobre a HawkDev.`;
+
+window.open(
+"https://wa.me/5543996609617?text=" + encodeURIComponent(mensagem),
+"_blank"
+);
+
+}
+
+</script>
+
+</body>
+</html>
